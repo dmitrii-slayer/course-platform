@@ -1,0 +1,13 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+    properties:
+      hibernate:
+        generate_statistics: true
+
+logging:
+  level:
+    root: WARN
+    com.courseplatform: WARN
